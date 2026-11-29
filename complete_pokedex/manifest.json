@@ -1,0 +1,9 @@
+{
+  "id": "complete_pokedex",
+  "name": "Complete the Pokedex",
+  "version": "1.0.0",
+  "api": 2,
+  "entry": "main.lua",
+  "category": "GAMEPLAY",
+  "description": "Makes all 151 Kanto Pokemon obtainable in a solo Pokemon Red game: trade evolutions evolve by level, the missing starters, Eevee and Blue exclusives appear in the wild where Blue puts them, Hitmonlee and Hitmonchan spar on Victory Road, Squirtle and the fossils come from fishing, and Mew waits on Route 24 as a one-time encounter."
+}
