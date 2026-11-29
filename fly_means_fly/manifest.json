@@ -1,0 +1,1 @@
+{"api":2,"category":"GAMEPLAY","description":"Every Pokemon that is at least part Flying type can learn HM02 Fly. The mod reads each species' types from the game's own data and adds Fly to the TM/HM list of any Flying type that was missing it.","entry":"main.lua","id":"fly_means_fly","name":"Fly Means Fly!","version":"1.0.0"}
