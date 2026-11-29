@@ -1,0 +1,9 @@
+{
+  "id": "bigger_bag",
+  "name": "Bigger Bag",
+  "version": "1.0.0",
+  "api": 2,
+  "entry": "main.lua",
+  "category": "GAMEPLAY",
+  "description": "Raises the item bag from 20 slots to 999 slots, using the game's own bagSize setting."
+}
