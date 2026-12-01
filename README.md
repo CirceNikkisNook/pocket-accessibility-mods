@@ -16,6 +16,8 @@ Built for Pocket Accessibility version 0.0.4. Every mod here has been tested wit
 
 **Free Stuff** — Adds a FREE STUFF option to the Start menu. Choosing it sets your bag to 99 each of Rare Candy, Full Restore, Max Revive, Max Repel, Escape Rope, Max Elixir, PP Up, HP Up, Protein, Iron, Carbos, Calcium, and Master Ball. It sets the count rather than adding to it, and nothing else in your bag is touched.
 
+**Safari Extra Time Accommodation** — Raises the Safari Zone step limit from 500 steps to 5,000 steps per game. The 500-step budget assumes sighted navigation; a blind player spends steps orienting, exploring and backtracking. The fee and the 30 Safari Balls are unchanged, so a game ends when the balls run out or the steps finally do.
+
 **TM Bot 3000** — Adds a TMS PLEASE option to the Start menu, under Free Stuff. Choosing it sets your bag to 99 copies of every TM in the game, TM01 through TM50. HMs are not included. All fifty TMs take 50 bag slots, so pair it with Bigger Bag, or the bot fills your bag in TM number order and reports the rest as not set.
 
 ## How to install
