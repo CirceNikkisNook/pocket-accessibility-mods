@@ -20,6 +20,8 @@ Built for Pocket Accessibility version 0.0.4. Every mod here has been tested wit
 
 **TM Bot 3000** — Adds a TMS PLEASE option to the Start menu, under Free Stuff. Choosing it sets your bag to 99 copies of every TM in the game, TM01 through TM50. HMs are not included. All fifty TMs take 50 bag slots, so pair it with Bigger Bag, or the bot fills your bag in TM number order and reports the rest as not set.
 
+**Quick Items** — Bind any bag item to a Control+number key and use it from the field without opening the bag. Focus an item in the bag and press Control with a number key (0-9) to bind it; out in the field, the same key uses the item exactly as if you had chosen it in the bag, refusal messages included. Items that need a target, like Potions, Revives and Rare Candies, open the party menu to ask which Pokemon. Bindings are remembered between sessions.
+
 ## How to install
 
 1. Download this repository (the green Code button, then Download ZIP) and extract it, or download a single mod's folder.
